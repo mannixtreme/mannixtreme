@@ -6,7 +6,7 @@ Most of my code is client work, so the repositories are private. Here's what it 
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Lectio](https://lectio.ae) | Schedules 200+ parish lectors at St. Mary's Church Dubai, with WhatsApp reminders | SvelteKit, TypeScript, Twilio |
+| [Ministerium Verbi Dei](https://lectio.ae) | Schedules the 200+ lectors of the Ministry of the Word of God at St. Mary's Church Dubai, with WhatsApp reminders | SvelteKit, TypeScript, Twilio |
 | [WebPrint Direct](https://webprint.abulhoul.ae) | Online print ordering; paid jobs go straight to the printer queue | SvelteKit, Supabase, Stripe |
 | [Abulhoul Printing Press](https://abulhoul.ae) | Company website with spine width and thermal roll calculators | HTML, CSS, JavaScript, PHP |
 | Production Planning & Status | Replaced a VB6 system; operators move jobs between stages by scanning | SvelteKit, SQL Server (internal) |
