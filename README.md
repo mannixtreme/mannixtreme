@@ -12,7 +12,7 @@ Most of my code is client work, so the repositories are private. Here's what it 
 | Production Planning & Status | Replaced a VB6 system; operators move jobs between stages by scanning | SvelteKit, SQL Server (internal) |
 | Plate Tracker | Printing plates used per job vs. what the ERP estimated | SvelteKit, Supabase, SQL Server (internal) |
 | [iFetcher](https://ifetcher.com) | Server move to a Hostinger VPS, plus LiveTrack for tagged bags | Laravel, SvelteKit, Cloudflare |
-| [Dukem Restaurant](https://dukemrestaurant.ae) | Website and QR menu for an Ethiopian restaurant with two branches in Dubai | SvelteKit, Cloudflare Workers, Astro, Supabase |
+| [Dukem Restaurant](https://dukemrestaurant.ae/online/old/) | Table QR menu for an Ethiopian restaurant with two branches in Dubai | Astro, Supabase |
 | Gathering RSVP | Registration and QR check-in for Filipino community events in Georgia | SvelteKit, Convex |
 
 More about me and my work: **[mnxtreme.net](https://mnxtreme.net)** · [LinkedIn](https://linkedin.com/in/ismael-misa)
