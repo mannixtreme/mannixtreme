@@ -1,6 +1,6 @@
 ### Hi, I'm Mannix (Ismael Misa)
 
-Full-stack developer in Dubai. I've been building software since the VB6 days; today I build web apps with SvelteKit and AI coding agents, plus Flutter mobile apps and design work. A lot of my work replaces old systems at a printing press without stopping the shop floor.
+IT Manager and full-stack developer in Dubai. I run IT at a printing press and build the apps it runs on, replacing old VB6 systems without stopping the shop floor. Today I build web apps with SvelteKit and AI coding agents, plus Flutter mobile apps, and I design what I build. Open to IT Manager or senior full-stack roles: Dubai, remote or relocation.
 
 Most of my code is client work, so the repositories are private. Here's what it runs:
 
